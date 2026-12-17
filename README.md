@@ -6,7 +6,7 @@ Software engineer with a research-software background: molecular-dynamics simula
 
 Contributions to the group's open-source simulation stack:
 
-- **[HOOMD-Blue](https://github.com/glotzerlab/hoomd-blue)** — molecular dynamics and Monte Carlo soft matter simulation on GPUs. Upstream contributions plus work in research forks: a 2D Coulombic-systems fork and a ReactiveLJ fork (coordination-attenuated Lennard-Jones potential with energy-consistent CPU/GPU forces).
+- **[HOOMD-Blue](https://github.com/glotzerlab/hoomd-blue)** — molecular dynamics and Monte Carlo soft matter simulation on GPUs. 
 - **[freud](https://github.com/glotzerlab/freud)** — particle trajectory analysis in scientific Python.
 - **[coxeter](https://github.com/glotzerlab/coxeter)** — geometry initialization and manipulation in 2D/3D.
 - **[vispy](https://github.com/vispy/vispy)** — OpenGL-accelerated visualization in Python.
